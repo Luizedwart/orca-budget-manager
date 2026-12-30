@@ -1,31 +1,16 @@
-# Orça — Gestão de orçamentos
+# Orça 4 · Demonstração de orçamentos
 
-[English](README.md) · Estudo de produto independente de Luiz Edwart. A interface usa português de Portugal e valores em euros. Todos os exemplos são fictícios.
+Abra index.html. Use somente dados fictícios. Recarregar repõe os oito exemplos iniciais. O modo cliente simula uma interação no mesmo navegador, sem enviar a proposta.
 
-## Pergunta de produto
+## Demonstração comercial
 
-Se a empresa tem vários orçamentos em aberto, como saber qual precisa de atenção hoje? Uma proposta pode estar parada porque falta uma medição interna ou porque o cliente ainda está decidindo. Por isso, o painel separa estado, pessoa responsável e prazo da próxima ação.
+Pergunte ao gestor “Quando o cliente pede uma alteração, como sabe quem ficou de responder?”
 
-## Abrir e demonstrar
+1. Abra Ver como cliente e confira o orçamento da Casa da Foz de 1.800 €.
+2. Em Pedir alteração, peça a pintura do teto e confirme. A equipa ganha uma tarefa para hoje.
+3. Clique em Rever orçamento. Adicione a pintura por 200 €, selecione Enviado e defina uma nova ação. Guarde.
+4. Confira os 2.000 € na v2 da proposta e aprove. O total aprovado sobe para 14.880 €. A aprovação não comprova pagamento.
 
-Abra index.html em um navegador moderno. Clique em **Ações em atraso** e selecione **Casa da Foz**. Marque como aprovado e salve. As ações em atraso passam de duas para uma, o valor aprovado de 12.880 € para 14.680 € e a aprovação de 67% para 75%. Esses valores demonstram a lógica do sistema.
+A taxa divide aprovações pelas decisões tomadas. Prazos seguem Lisboa. Os preços são finais e não há cálculo fiscal. O histórico regista eventos sem preservar versões integrais. O link de contacto abre o Instagram do autor.
 
-Em **Novo orçamento**, informe cliente, obra, responsável, itens e condições. Use **Imprimir / PDF** para abrir a impressão do navegador. A impressão não grava o orçamento. Use **Guardar orçamento** para salvar. **Repor dados** substitui os registros locais após confirmação.
-
-## Regras e limites
-
-- Os cartões superiores usam a base inteira. Os filtros afetam a lista e a soma da seleção.
-- A taxa divide aprovações pelas decisões concluídas. Aprovação não confirma pagamento.
-- Quantidades inteiras e preços finais em centavos. Não há cálculo fiscal. Os prazos seguem Lisboa.
-- HTML, CSS e JavaScript sem dependências. Os dados ficam no navegador, se o armazenamento local estiver disponível. Não há login, sincronização, histórico de alterações ou envio de mensagens. Não use dados reais.
-- Execute node test.cjs para verificar a lógica com armazenamento e interface simulados. Valide impressão e visual em navegador real antes de publicar.
-
-## Validação proposta
-
-Observar três gestores escolhendo qual proposta rever primeiro. Registrar tempo até a decisão, escolhas equivocadas e informações ausentes. Ainda não há resultados de testes com clientes.
-
-## Painel v2
-
-![Orça](preview.png)
-
-Clique num indicador ou numa barra para abrir as propostas correspondentes. Consulte a agenda ou selecione um cliente ou responsável. Ctrl+K ativa a busca. O CSV inclui a seleção atual ou todos os registros da visão geral. O gráfico usa valores atuais agrupados por data de criação e exclui registros antigos sem essa data. Créditos de Manrope e Lucide em THIRD-PARTY.txt.
+Execute node test.cjs para verificar a lógica. Leia [SECURITY.md](SECURITY.md) antes de publicar.
